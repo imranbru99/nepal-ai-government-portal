@@ -1,0 +1,516 @@
+{
+  "name": "Nepal",
+  "slug": "nepal",
+  "iso2": "NP",
+  "accent": "#DC143C",
+  "capital": "Kathmandu",
+  "officialName": "Federal Democratic Republic of Nepal",
+  "tagline": "Singha Durbar desks for the Balen Shah Council of Ministers",
+  "population": "About 30 million",
+  "departmentsOnline": 8,
+  "languages": [
+    "Nepali",
+    "English"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Uses the 27 March 2026 Shah cabinet portfolios, including Health and Food Safety",
+    "Keeps land, cooperatives, and local government in the ministry Pratibha Rawal leads",
+    "Routes by province and district, from Morang and Kathmandu to Kailali"
+  ],
+  "priorityServices": [
+    "health-food-safety",
+    "education-sports",
+    "finance",
+    "home-affairs",
+    "land-federal-affairs",
+    "agriculture-forests"
+  ],
+  "nationalFocus": "Federal ministry counters at Singha Durbar, then the province, district, and local level that actually keeps the record.",
+  "geo": {
+    "levels": [
+      "Province",
+      "District",
+      "Local level"
+    ],
+    "regions": [
+      {
+        "name": "Koshi",
+        "districts": [
+          {
+            "name": "Morang",
+            "areas": [
+              "Biratnagar",
+              "Urlabari"
+            ]
+          },
+          {
+            "name": "Jhapa",
+            "areas": [
+              "Damak",
+              "Birtamod"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Bagmati",
+        "districts": [
+          {
+            "name": "Kathmandu",
+            "areas": [
+              "Kathmandu Metro",
+              "Kirtipur"
+            ]
+          },
+          {
+            "name": "Lalitpur",
+            "areas": [
+              "Lalitpur Metro",
+              "Godawari"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Gandaki",
+        "districts": [
+          {
+            "name": "Kaski",
+            "areas": [
+              "Pokhara",
+              "Annapurna"
+            ]
+          },
+          {
+            "name": "Tanahun",
+            "areas": [
+              "Byas",
+              "Shuklagandaki"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sudurpashchim",
+        "districts": [
+          {
+            "name": "Kailali",
+            "areas": [
+              "Dhangadhi",
+              "Godawari"
+            ]
+          },
+          {
+            "name": "Kanchanpur",
+            "areas": [
+              "Bhimdatta",
+              "Bedkot"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Federal parliamentary republic under the 2015 Constitution. Executive power sits in the Council of Ministers, capped at twenty-five members drawn from the Federal Parliament.",
+  "executive": "President Ram Chandra Paudel appoints the Prime Minister. Balendra Shah has led the Council of Ministers since 27 March 2026 for the Rastriya Swatantra Party, and also holds Defence. Chief Secretary Gobinda Bahadur Karki heads the civil service. Checked 2 December 2026.",
+  "repoDescription": "Nepal citizen desk for the Balen Shah Council of Ministers at Singha Durbar, including Health and Food Safety, Education and Sports, and the Ministry of Home Affairs.",
+  "sources": [
+    "https://opmcm.gov.np/",
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Nepal"
+  ],
+  "ministries": [
+    {
+      "slug": "health-food-safety",
+      "name": "Ministry of Health and Food Safety",
+      "icon": "HeartPulse",
+      "description": "Federal ministry held by Nisha Mehta since 27 March 2026, covering public hospitals, food safety, and health services that used to be split from routine public-health work.",
+      "services": [
+        {
+          "name": "Public hospital registration",
+          "description": "Open a patient file at a federal or provincial public hospital using the district you live in."
+        },
+        {
+          "name": "Food-safety complaint about a market",
+          "description": "Report unsafe food sold in a named local level to the ministry's food-safety side."
+        },
+        {
+          "name": "Specialist referral letter",
+          "description": "Ask a public hospital for a referral into a higher centre such as a Kathmandu teaching hospital."
+        }
+      ],
+      "commonIssues": [
+        "Hospital file still under an old district",
+        "Complaint closed because the market ward was missing",
+        "Referral refused without the originating hospital stamp"
+      ],
+      "documentTips": [
+        "Bring the citizenship certificate or the birth registration and the previous discharge slip.",
+        "Name the shop, the local level, and the date of purchase."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a public hospital file",
+          "steps": [
+            {
+              "title": "Name the hospital",
+              "body": "Say whether the file starts at a Koshi, Bagmati, or other provincial hospital."
+            },
+            {
+              "title": "Describe the product",
+              "body": "Include the shop name and the local level, not only the province."
+            },
+            {
+              "title": "Carry the lower-hospital note",
+              "body": "The receiving hospital looks for that register number before it opens a new file."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education-sports",
+      "name": "Ministry of Education and Sports",
+      "icon": "GraduationCap",
+      "description": "Federal ministry held by Sasmit Pokharel, responsible for school education and sports rather than a separate sports-only desk.",
+      "services": [
+        {
+          "name": "Community-school admission",
+          "description": "Apply for a place in a community school through the local level that runs it."
+        },
+        {
+          "name": "Grade-sheet verification",
+          "description": "Ask the school and the education office to verify a grade sheet for work or further study."
+        },
+        {
+          "name": "Sports-association recognition",
+          "description": "Check whether a district sports club is recognised by the ministry's sports side."
+        }
+      ],
+      "commonIssues": [
+        "School says the ward is outside its catchment",
+        "Grade sheet name does not match the citizenship certificate",
+        "Club still registered under a dissolved committee"
+      ],
+      "documentTips": [
+        "Birth registration and the parent's citizenship certificate are required.",
+        "Quote the symbol number and the year of the exam."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply to a community school",
+          "steps": [
+            {
+              "title": "Pick the local level",
+              "body": "Kathmandu Metro and Kirtipur do not share one admission list."
+            },
+            {
+              "title": "Match the symbol number",
+              "body": "The office will not verify a sheet that has no symbol number."
+            },
+            {
+              "title": "File in the right district",
+              "body": "A Kaski club is not processed as a Kathmandu file."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "Federal ministry held by Dr Swarnim Wagle, responsible for the treasury, revenue policy, and the budget presented to the Federal Parliament.",
+      "services": [
+        {
+          "name": "Permanent account number",
+          "description": "Apply for the permanent account number the revenue administration uses for a person or firm."
+        },
+        {
+          "name": "Revenue clearance for a contract",
+          "description": "Request the clearance a federal contract office asks for before it pays a supplier."
+        },
+        {
+          "name": "Budget-programme enquiry",
+          "description": "Ask which ministry's budget head funds a federal programme you have been told to apply for."
+        }
+      ],
+      "commonIssues": [
+        "PAN refused because the citizenship number was mistyped",
+        "Clearance older than the contract window",
+        "Programme name does not match a budget head"
+      ],
+      "documentTips": [
+        "The citizenship certificate must be legible and current.",
+        "Keep the last tax voucher with the request."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a permanent account number",
+          "steps": [
+            {
+              "title": "Choose person or firm",
+              "body": "A firm file also needs the registration certificate from the office that incorporated it."
+            },
+            {
+              "title": "Quote the taxpayer number",
+              "body": "The finance desk will not search by shop name alone."
+            },
+            {
+              "title": "Read the head before you travel",
+              "body": "A provincial office cannot pay a programme that is still only a federal announcement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "home-affairs",
+      "name": "Ministry of Home Affairs",
+      "icon": "Shield",
+      "description": "Federal ministry held by Sudan Gurung since 9 June 2026, responsible for internal security, district administration, and the chief district officers.",
+      "services": [
+        {
+          "name": "Citizenship certificate copy",
+          "description": "Apply through the district administration office for a copy or replacement of a citizenship certificate."
+        },
+        {
+          "name": "District administration recommendation",
+          "description": "Ask the chief district officer's office for the recommendation another ministry requires."
+        },
+        {
+          "name": "Local incident report extract",
+          "description": "Request the extract of a report filed with the district police that a lost-document file needs."
+        }
+      ],
+      "commonIssues": [
+        "Copy delayed because the ward recommendation is missing",
+        "Recommendation rejected as older than thirty days",
+        "Extract missing the report number"
+      ],
+      "documentTips": [
+        "The ward office recommendation has to name the holder and the parents.",
+        "Carry the citizenship certificate and two photographs if the district still asks for them."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Replace a citizenship certificate",
+          "steps": [
+            {
+              "title": "Start at the district",
+              "body": "Morang and Jhapa applications are not accepted in Kathmandu unless the record has been transferred."
+            },
+            {
+              "title": "Name the receiving office",
+              "body": "A recommendation for a passport is worded differently from one for a land file."
+            },
+            {
+              "title": "Use the extract once",
+              "body": "Immigration and education desks both ask for this number if a document was lost."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "land-federal-affairs",
+      "name": "Ministry of Land Management, Cooperatives and Federal Affairs",
+      "icon": "Landmark",
+      "description": "Federal ministry held by Pratibha Rawal, combining land records, cooperatives, and the federal affairs link to provinces and local levels.",
+      "services": [
+        {
+          "name": "Land-ownership certificate copy",
+          "description": "Request a copy of the land-ownership certificate from the survey and land office for the district."
+        },
+        {
+          "name": "Cooperative registration update",
+          "description": "Update the committee of a savings or producer cooperative registered with the ministry."
+        },
+        {
+          "name": "Local-level boundary confirmation",
+          "description": "Ask federal affairs to confirm which local level a settlement falls in after a boundary change."
+        }
+      ],
+      "commonIssues": [
+        "Plot number does not match the field book",
+        "New committee rejected without the general-assembly minute",
+        "Service office still using the old village development committee name"
+      ],
+      "documentTips": [
+        "Bring the previous certificate or the deed number and the owner's citizenship certificate.",
+        "The minute must be signed and name the district."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Request a land-ownership copy",
+          "steps": [
+            {
+              "title": "Quote the plot",
+              "body": "The land office searches by kitta number, not by a house nickname."
+            },
+            {
+              "title": "File the minute",
+              "body": "The registrar will not guess which cooperative you mean from a person's name."
+            },
+            {
+              "title": "Use the confirmed name",
+              "body": "School and health files should then use that local level, not the old VDC."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture-forests",
+      "name": "Ministry of Agriculture, Forests and Environment",
+      "icon": "Trees",
+      "description": "Federal ministry held by Geeta Chaudhary, combining agriculture, forests, and environment in the Shah cabinet.",
+      "services": [
+        {
+          "name": "Farmer listing for support",
+          "description": "Ask the agriculture office to list a holding so it is visible for seed or extension support."
+        },
+        {
+          "name": "Community-forest user-group paper",
+          "description": "Request a copy of the community-forest user-group certificate."
+        },
+        {
+          "name": "Environmental note for a small works project",
+          "description": "Check whether a rural works project needs an environmental note before the local level funds it."
+        }
+      ],
+      "commonIssues": [
+        "Holding listed in the wrong local level",
+        "Certificate still names a chair who has left",
+        "Note delayed because the site sketch was missing"
+      ],
+      "documentTips": [
+        "The local-level recommendation should describe the crop and the ward.",
+        "The request should include the forest name and the district."
+      ],
+      "guidedFlows": [
+        {
+          "title": "List a farm holding",
+          "steps": [
+            {
+              "title": "Name the crop and ward",
+              "body": "A Kailali listing is not filed as a Kathmandu urban plot."
+            },
+            {
+              "title": "Match the group name",
+              "body": "The forest office will not search by a person's nickname."
+            },
+            {
+              "title": "Wait for the written note",
+              "body": "Do not treat a verbal answer from a ward member as the ministry's clearance."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy-irrigation",
+      "name": "Ministry of Energy, Water Resources and Irrigation",
+      "icon": "Zap",
+      "description": "Federal ministry held by Biraj Bhakta Shrestha for electricity, water resources, and irrigation systems.",
+      "services": [
+        {
+          "name": "Rural electricity connection status",
+          "description": "Check a connection request already filed with the electricity authority for your local level."
+        },
+        {
+          "name": "Irrigation turn request",
+          "description": "Ask the irrigation office for a turn on a government canal during planting."
+        },
+        {
+          "name": "Drinking-water scheme enquiry",
+          "description": "Ask whether a water-user scheme in the ward is registered with the ministry."
+        }
+      ],
+      "commonIssues": [
+        "Pole number missing from the request",
+        "Turn missed because the water-user list was closed",
+        "Scheme registered to a committee that no longer meets"
+      ],
+      "documentTips": [
+        "Quote the consumer number if you already have a meter.",
+        "The farmer listing from the agriculture ministry helps the irrigation office find the plot."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a rural electricity connection",
+          "steps": [
+            {
+              "title": "Give the local level and the pole area",
+              "body": "A ward name alone is not enough in a district with several feeders."
+            },
+            {
+              "title": "Name the canal",
+              "body": "Say which branch of the system serves the plot."
+            },
+            {
+              "title": "Update the chair first",
+              "body": "Payments and repairs follow the registered chair until the minute is filed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "infrastructure",
+      "name": "Ministry of Infrastructure Development",
+      "icon": "Bus",
+      "description": "Federal ministry held by Sunil Lamsal for roads, bridges, and other physical infrastructure development.",
+      "services": [
+        {
+          "name": "Local road project status",
+          "description": "Ask which infrastructure project covers a district road the local level has been promised."
+        },
+        {
+          "name": "Bridge closure notice",
+          "description": "Check whether a district bridge is under a formal closure or weight limit."
+        },
+        {
+          "name": "Right-of-way question",
+          "description": "Ask whether a planned building sits inside a road right of way."
+        }
+      ],
+      "commonIssues": [
+        "Project name does not match the budget head",
+        "Notice posted only at the site and not at the district office",
+        "Answer quotes the wrong kilometre"
+      ],
+      "documentTips": [
+        "Give the road's local name and the two towns it joins.",
+        "Quote the bridge and the highway or district road number if you know it."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a district road project",
+          "steps": [
+            {
+              "title": "Match the budget head",
+              "body": "The finance ministry's head and this ministry's project name must refer to the same road."
+            },
+            {
+              "title": "Read the written limit",
+              "body": "A social-media post is not the closure order."
+            },
+            {
+              "title": "Use the kitta number",
+              "body": "The infrastructure office can then speak to the land record."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
